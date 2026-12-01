@@ -7,7 +7,7 @@
 # migrações que faltam, e garante uma escola) e inicia o servidor.
 # Etapa 1 (opcional): build do front para servir no mesmo endereço da API.
 #   docker build --build-arg VITE_API_URL=https://<endereço-da-api> -t first2work-api .
-FROM node:20-slim AS front
+FROM node:25-slim AS front
 ARG VITE_API_URL=""
 WORKDIR /front
 COPY app/frontend/package*.json ./
